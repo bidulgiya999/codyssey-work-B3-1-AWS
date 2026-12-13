@@ -1,5 +1,7 @@
 # 실습 그림과 증빙
 
+[클릭형 아키텍처와 AWS 요청 흐름 영상](https://bidulgiya999.github.io/codyssey-work-B3-1-AWS/)
+
 ## GitHub의 Last commit message
 
 **Last commit message**는 해당 파일이나 폴더를 마지막으로 변경한 **커밋의 제목**이다. 커밋은 저장소에 남긴 변경 기록이며, 제목은 그때 무엇을 추가하거나 수정했는지 짧게 설명한다.
