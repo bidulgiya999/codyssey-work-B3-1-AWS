@@ -44,8 +44,8 @@ AWS 서울 리전(`ap-northeast-2`)에 실습용 VPC와 퍼블릭 서브넷을 �
 
 ## 실습 기록
 
-- [트러블슈팅 보고서](docs/troubleshooting.md)
-- [리소스 정리 체크리스트](docs/cleanup-checklist.md)
+- [트러블슈팅 보고서](<docs/troubleshooting(SSH-키-권한-오류-해결).md>)
+- [리소스 정리 체크리스트](<docs/cleanup-checklist(리소스-정리-확인).md>)
 - [PowerShell 명령·출력 해설](powershell/README.md)
 - [실습 그림과 증빙](docs/README.md)
 - [AWS 실습 개념북과 용어사전](concepts/README.md)
