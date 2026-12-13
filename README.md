@@ -23,16 +23,16 @@ AWS 서울 리전(`ap-northeast-2`)에 실습용 VPC와 퍼블릭 서브넷을 �
 | 보안 그룹 | `jae-codyssey-web-sg` · HTTP TCP 80은 `0.0.0.0/0`, SSH TCP 22는 내 공인 IPv4 `/32` |
 | 실습 사용자 | `jae-codyssey` · 실습에 필요한 EC2/VPC 권한을 연결함 |
 
-[아키텍처 다이어그램](docs/architecture.png)
+[아키텍처 다이어그램과 그림 설명](docs/README.md#architecture)
 
-[라우팅 설정 화면](docs/screenshots/routes-active.png)
+[라우팅 설정 화면과 그림 설명](docs/README.md#routes-active)
 
 ## 외부 접속 검증
 
 - **검증 방식** · A (Windows 브라우저 접속)
 - **검증 당시 URL** · `http://54.116.40.80`
 - **검증 결과** · 브라우저에서 Nginx 기본 페이지가 정상적으로 표시됨
-- **제출용 캡처** · [브라우저 접속 화면](docs/screenshots/web-access.png)
+- **제출용 캡처** · [브라우저 접속 화면과 그림 설명](docs/README.md#web-access)
 
 | 함께 확인한 항목 | 결과 |
 | --- | --- |
@@ -47,4 +47,6 @@ AWS 서울 리전(`ap-northeast-2`)에 실습용 VPC와 퍼블릭 서브넷을 �
 - [트러블슈팅 보고서](docs/troubleshooting.md)
 - [리소스 정리 체크리스트](docs/cleanup-checklist.md)
 - [PowerShell 명령·출력 해설](powershell/README.md)
-- [AWS 실습 개념북과 용어사전](docs/aws-glossary.md)
+- [실습 그림과 증빙](docs/README.md)
+- [AWS 실습 개념북과 용어사전](concepts/README.md)
+- [체크리스트 17개 답변과 이유](answers/README.md)
